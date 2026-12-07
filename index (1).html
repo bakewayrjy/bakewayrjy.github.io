@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#8E1B22">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bake Way Rajahmundry</title>
+<link rel="preload" as="image" href="img/heroc-980.webp" imagesrcset="img/heroc-640.webp 640w, img/heroc-980.webp 980w" imagesizes="(max-width:1180px) 100vw, 1180px" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Noto+Sans:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm neighbourhood bakery-café, proud and generous
+   IDEA the Bake Way printed menu and its shop awning: maroon ribbons, gold rules, scalloped edges
+   PICTURE the full bakery spread in a gold-framed arch on a chocolate ground, then every dish photographed
+   COLOUR cream ground, maroon dominant, chocolate deep fields, gold accent; night = chocolate ground
+   TYPE Fraunces (italic display) + DM Sans; Noto Sans for the rupee sign
+   LAYOUT hero: arch picture left, headline right; phone: headline, picture, buttons. Menu in two aligned columns, one on phones */
+:root{color-scheme:light dark;--bg:light-dark(#FBF5EA,#1C0F0A);--bg2:light-dark(#F4EADA,#24140D);--ink:light-dark(#2E1A12,#F5EADB);--muted:light-dark(#6B5446,#CDB8A4);--maroon:#8E1B22;--maroon2:light-dark(#8E1B22,#C2414A);--gold:light-dark(#A97A2C,#DDAE62);--line:light-dark(#E6D7BF,#45302A);--card:light-dark(#FFFDF8,#2B1A12);--choc:#2B160E;--cream:#FBF5EA}
+:root[data-theme=light]{color-scheme:only light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.rs{font-family:"Noto Sans",sans-serif;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(4vw,16px)}
+.scallop{height:16px;background:radial-gradient(circle at 12px 16px,var(--maroon) 11.5px,transparent 12px) 0 0/24px 16px repeat-x}
+.scallop.down{background:radial-gradient(circle at 12px 0,var(--maroon) 11.5px,transparent 12px) 0 0/24px 16px repeat-x}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.chip:focus-visible,.tog:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.rib{display:inline-block;background:var(--maroon);color:var(--cream);font-family:Fraunces,serif;font-style:italic;font-weight:600;padding:6px 40px 8px;clip-path:polygon(0 0,100% 0,93% 50%,100% 100%,0 100%,7% 50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{height:8px;background:var(--maroon);border-bottom:3px solid var(--gold)}
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;padding:6px 12px;border-radius:12px}
+:root[data-theme=dark] .logo{background:var(--cream)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{background:var(--cream)}}
+.logo img{height:44px;width:auto}
+.links{display:flex;align-items:center;gap:22px;font-weight:600}
+.links a{text-decoration:none}
+.links a:not(.btn):hover{color:var(--maroon2)}
+.call{background:var(--maroon);color:#FBF5EA;min-height:44px}
+@media(max-width:640px){.links a:not(.btn){display:none}.logo img{height:36px}}
+</style>
+<div class="top"></div>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Bake Way home"><img src="img/logo.webp" alt="Bake Way — Bakery, Café, Snacks"></a>
+    <div class="links">
+      <a href="#menu">Menu</a><a href="#bakes">Our bakes</a><a href="#visit">Visit us</a>
+      <a class="btn call" href="tel:+916302611121"><svg width="18" height="18" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 7.5l-6 1.5C9.5 9.5 8 11.5 8.3 13.6 10 27 21 38 34.4 39.7c2.1.3 4.1-1.2 4.6-3.2l1.5-6-8-4-4 4c-5-2.4-8.6-6-11-11l4-4z"/></svg>+91 63026 11121</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--bg);text-align:center}
+.hero .in{max-width:1180px;margin:0 auto;padding:clamp(28px,4vw,44px) max(4vw,16px) 0;display:flex;flex-direction:column;align-items:center}
+.hlogo{padding:10px 18px;border-radius:18px}
+:root[data-theme=dark] .hlogo{background:var(--cream)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hlogo{background:var(--cream)}}
+.hlogo img{height:clamp(96px,12vw,150px);width:auto}
+.hero h1{margin:14px 0 0;background:var(--maroon);color:var(--cream);font-family:Fraunces,serif;font-style:italic;font-weight:600;font-size:clamp(40px,6vw,66px);line-height:1.05;padding:10px clamp(56px,8vw,96px) 16px;clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%)}
+.tag{margin:16px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;color:var(--gold);font-weight:700;font-size:15px}
+.tag i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.spread{width:100%;max-width:1180px;margin-top:6px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 92%,transparent);mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 92%,transparent)}
+.icons{width:100%;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:6px 0 30px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 4px;text-decoration:none;color:var(--maroon2);border-left:1px solid var(--line);border-radius:6px}
+.ic:first-child{border-left:0}
+.ic:hover{background:var(--bg2)}
+.ic span{color:var(--ink);font-weight:600;font-size:14px;white-space:nowrap}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 0 34px}
+.b-gold{background:var(--maroon);color:var(--cream)}
+.b-ghost{border-color:var(--maroon2);color:var(--maroon2)}
+.cband{background:var(--maroon);color:var(--cream)}
+.cband .in2{max-width:1180px;margin:0 auto;padding:22px max(4vw,16px) 26px}
+.ocs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.oc{border:1.5px solid #E2B96A;border-radius:16px;background:rgba(0,0,0,.12);padding:16px 18px 18px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.oc p{margin:0}
+.ol{color:#E2B96A;font-weight:700;font-size:12px;letter-spacing:.2em}
+.oa{display:flex;align-items:center;gap:8px;font-family:Fraunces,serif;font-weight:600;font-size:20px;color:#E2B96A}
+.oa span{color:var(--cream)}
+.ocity{color:#F3DDB5;font-size:14px}
+.op{margin-top:6px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 7px;background:var(--cream);color:var(--maroon);border-radius:999px;text-decoration:none;font-weight:700;font-size:17px;white-space:nowrap}
+.opi{width:30px;height:30px;border-radius:50%;background:var(--maroon);color:var(--cream);display:grid;place-items:center}
+.cline{margin:16px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;color:#F3DDB5;font-weight:600;font-size:14px}
+.cline span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.cline i{width:5px;height:5px;background:#E2B96A;transform:rotate(45deg)}
+@media(max-width:820px){.icons{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:6px}.ic:nth-child(6){border-left:0}}
+@media(max-width:600px){.ocs{grid-template-columns:minmax(0,1fr)}.icons{grid-template-columns:repeat(3,minmax(0,1fr))}.ic{border-left:0}}
+</style>
+<header class="hero" id="home">
+  <div class="in">
+    <div class="hlogo"><img src="img/logo.webp" alt="Bake Way — Bakery, Café, Snacks"></div>
+    <h1>Food Menu</h1>
+    <p class="tag"><span>Freshly Baked</span><i></i><span>Delicious</span><i></i><span>Hygienic</span></p>
+    <img class="spread" src="img/heroc-980.webp" srcset="img/heroc-640.webp 640w, img/heroc-980.webp 980w" sizes="(max-width:1180px) 100vw, 1180px" width="980" height="588" fetchpriority="high" decoding="async" alt="Chocolate cake, burger, pizza, cookies, puffs, red velvet cake and mocktails from Bake Way">
+    <nav class="icons" aria-label="What we offer"><a class="ic" href="#bakes"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40h32"/><path d="M10 40V28h28v12"/><path d="M10 33c3 2.2 6 2.2 9.3 0s6.2-2.2 9.4 0 6.3 2.2 9.3 0"/><path d="M15 28v-6h18v6"/><path d="M24 22v-5"/><path d="M24 11.5c-1.6 1.6-1.6 3.4 0 4.5 1.6-1.1 1.6-2.9 0-4.5z"/></svg><span>Cakes</span></a><a class="ic" href="#bakes"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 23c-3.5-.8-5-3.6-4-6.6C8.3 12.3 14.5 10 24 10s15.7 2.3 17 6.4c1 3-.5 5.8-4 6.6V39H11z"/><path d="M18 18l-3 5M26 17l-3 5M34 18l-3 5"/></svg><span>Breads</span></a><a class="ic" href="#burgers"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 22c0-7 6.7-12 15-12s15 5 15 12z"/><path d="M7 27.5c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2 3 2 4 2"/><path d="M9 32h30c0 4-3 7-7 7H16c-4 0-7-3-7-7z"/></svg><span>Burgers</span></a><a class="ic" href="#veg-pizzas"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42L8 13c10-5.5 22-5.5 32 0z"/><path d="M10.6 18c8.3-4 18.5-4 26.8 0"/><circle cx="21" cy="23" r="2.2"/><circle cx="28.5" cy="27" r="2.2"/><circle cx="23.5" cy="33" r="1.8"/></svg><span>Pizzas</span></a><a class="ic" href="#sandwiches"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 33L37 9l4 3v21z"/><path d="M7 33h34v5H7z"/><path d="M13 29l23-18"/></svg><span>Sandwiches</span></a><a class="ic" href="#frankies"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 41L33 7c4.5 1.6 7.4 4.6 7.6 8.4L21.5 43c-2.6.9-4.8.4-6.5-2z"/><path d="M29 13.5c-1.8 2.4-.8 4.6 1.4 5.4"/><path d="M25 21c-1.8 2.4-.8 4.6 1.4 5.4"/></svg><span>Frankies</span></a><a class="ic" href="#beverages"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 17h20l-3 25H17z"/><path d="M12 17h24"/><path d="M26 17l4-11h5"/><path d="M15.4 27h17.2"/></svg><span>Beverages</span></a><a class="ic" href="#ice-cream"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 22l8 20 8-20"/><path d="M14.5 22c-2-1-3-3-3-5 0-4 4-7.4 8.2-6.2C20.6 7.7 22.3 6 24 6s3.4 1.7 4.3 4.8C32.5 9.6 36.5 13 36.5 17c0 2-1 4-3 5z"/><path d="M19 28l10 0"/></svg><span>Ice Cream</span></a><a class="ic" href="#ice-cream"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 19h18l-3 23H18z"/><path d="M13.5 19c0-4.5 4.6-7.5 10.5-7.5S34.5 14.5 34.5 19"/><path d="M27 11.6l3.5-7.6"/><path d="M16.2 27h15.6"/></svg><span>Milk Shakes</span></a></nav>
+    <div class="ctas"><a class="btn b-gold" href="#menu">See the full menu</a><a class="btn b-ghost" href="#visit">Find an outlet</a></div>
+  </div>
+  <div class="cband">
+    <div class="scallop" style="background-color:var(--bg)"></div>
+    <div class="in2">
+      <div class="ocs"><div class="oc"><p class="ol">◆ MAIN OUTLET ◆</p><p class="oa"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-13-12.2-13-23a13 13 0 0 1 26 0c0 10.8-13 23-13 23z"/><circle cx="24" cy="20" r="4.5"/></svg><span>Nandam Gani Raju Junction</span></p><p class="ocity">Rajahmundry</p><a class="op" href="tel:+916302611121"><span class="opi"><svg width="15" height="15" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 7.5l-6 1.5C9.5 9.5 8 11.5 8.3 13.6 10 27 21 38 34.4 39.7c2.1.3 4.1-1.2 4.6-3.2l1.5-6-8-4-4 4c-5-2.4-8.6-6-11-11l4-4z"/></svg></span>+91 63026 11121</a></div><div class="oc"><p class="ol">◆ BRANCH ◆</p><p class="oa"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-13-12.2-13-23a13 13 0 0 1 26 0c0 10.8-13 23-13 23z"/><circle cx="24" cy="20" r="4.5"/></svg><span>J N Road</span></p><p class="ocity">Rajahmundry</p><a class="op" href="tel:+917780245172"><span class="opi"><svg width="15" height="15" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 7.5l-6 1.5C9.5 9.5 8 11.5 8.3 13.6 10 27 21 38 34.4 39.7c2.1.3 4.1-1.2 4.6-3.2l1.5-6-8-4-4 4c-5-2.4-8.6-6-11-11l4-4z"/></svg></span>77802 45172</a></div></div>
+      <p class="cline"><span>Open 11 am – 10 pm</span><i></i><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igh" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igh)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.5" cy="7.5" r="1.1" fill="#fff"/></svg>@bakeway_cakes</span><i></i><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1877F2"/><path d="M13.4 20v-6.6h2.2l.34-2.6H13.4V9.2c0-.75.21-1.27 1.3-1.27h1.38V5.6c-.24-.03-1.06-.1-2-.1-1.98 0-3.34 1.21-3.34 3.43v1.9H8.5v2.6h2.24V20z" fill="#fff"/></svg>Bake Way Rajahmundry</span></p>
+    </div>
+  </div>
+</header>
+
+
+<style>
+.cats{position:sticky;top:68px;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 14px -10px rgba(62,30,15,.25)}
+.cats .wrap{display:flex;align-items:center;gap:12px;padding-block:10px}
+.sep{flex:none;width:1px;height:28px;background:var(--line)}
+.rail{flex:1;position:relative;display:flex;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;flex:1;padding:2px 4px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;white-space:nowrap;text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;background:var(--card);transition:background .15s,color .15s}
+.chip:hover{border-color:var(--gold)}
+.chip.on{background:var(--maroon);border-color:var(--maroon);color:var(--cream)}
+.chip.off{display:none}
+.arr{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--maroon2);display:grid;place-items:center;cursor:pointer;font:700 18px/1 "DM Sans",sans-serif}
+.arr:hover{border-color:var(--gold)}
+.arr:disabled{opacity:.35;cursor:default}
+.tog{flex:none;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 10px;border-radius:999px;border:1.5px solid #2E7D32;background:var(--card);color:var(--ink);font:600 14px "DM Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.tog i{width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;transition:background .2s}
+.tog i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:left .2s}
+.tog[aria-pressed=true]{background:#2E7D32;color:#fff}
+.tog[aria-pressed=true] i{background:rgba(255,255,255,.35)}
+.tog[aria-pressed=true] i::after{left:19px}
+.tog .vm{width:13px;height:13px;border:1.6px solid currentColor;border-radius:2px;display:grid;place-items:center;color:#2E7D32}
+.tog .vm::after{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.tog[aria-pressed=true] .vm{color:#fff}
+.vnote{display:none;background:#E8F3E8;color:#1E5E22;text-align:center;font-weight:600;font-size:14px;padding:8px 16px;border-top:1px solid #CFE5CF}
+:root[data-theme=dark] .vnote{background:#16301A;color:#BFE3C0;border-color:#244A28}
+.veg-on .vnote{display:block}
+@media(max-width:640px){.cats{top:60px}.arr,.sep{display:none}.tog{padding:0 12px 0 8px}.tog .lbl{display:none}}
+</style>
+<div class="cats" id="menu">
+  <div class="wrap">
+    <button class="tog" id="veg" aria-pressed="false" type="button"><i></i><span class="vm" aria-hidden="true"></span><span>Veg<span class="lbl"> only</span></span></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button class="arr" id="prev" type="button" aria-label="Scroll categories left">‹</button>
+    <div class="rail"><div class="chips" id="chips"></div></div>
+    <button class="arr" id="next" type="button" aria-label="Scroll categories right">›</button>
+  </div>
+  <div class="vnote">Showing veg items only</div>
+</div>
+
+<style>
+.sec{padding-block:clamp(36px,5vw,64px)}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec.alt{background:var(--bg2)}
+.sec.gone{display:none}
+.head{text-align:center;margin-bottom:26px}
+.kick{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--gold);font-weight:700;font-size:14px;margin-bottom:10px}
+.kick::before,.kick::after{content:"";width:34px;height:1px;background:var(--gold)}
+.head .rib{font-size:clamp(30px,4.4vw,44px);line-height:1.08;padding:6px clamp(36px,6vw,72px) 10px}
+.head p{margin:10px 0 0;font-family:Fraunces,serif;font-style:italic;color:var(--muted);font-size:18px}
+.pics{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:16px;margin:0 auto 30px;max-width:var(--mw)}
+.pics figure{margin:0;padding:6px;background:var(--card);border-radius:18px;box-shadow:0 1px 2px rgba(62,30,15,.08),0 10px 24px rgba(62,30,15,.12)}
+.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.colh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:Fraunces,serif;font-weight:600;font-size:22px;color:var(--maroon2);border-bottom:1.5px solid var(--gold);padding-bottom:8px;margin:0}
+.colh small{font:700 12px "DM Sans",sans-serif;color:var(--gold)}
+.it{display:flex;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.it.last{border-bottom:0}
+.it.hide{display:none}
+.mk{flex:none;width:13px;height:13px;margin-top:6px;border:1.6px solid;border-radius:2px;display:grid;place-items:center}
+.mk::after{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.mk.v{color:#2E7D32}.mk.n{color:#B3261E}
+.it .r{flex:1}
+.it .t{display:flex;align-items:baseline;gap:8px}
+.it .n{font-weight:600;font-size:17px}
+.it .dot{flex:1;border-bottom:1.5px dotted var(--line);min-width:16px}
+.it .p{color:var(--maroon2);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.it .p em{font-style:normal;color:var(--gold);padding:0 4px;font-weight:500}
+.it .d{margin:3px 0 0;color:var(--muted);font-size:14.5px}
+.szs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;max-width:330px}
+.szs div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 4px;text-align:center}
+.szs small{display:block;color:var(--muted);font-size:13px}
+.szs b{color:var(--maroon2);font-size:16px;white-space:nowrap}
+.tbc{color:var(--gold);font-size:13px;font-weight:600}
+.addon{margin-top:22px;display:flex;align-items:center;gap:14px;padding:12px 18px;border:1.5px dashed var(--line);border-radius:12px}
+.addon small{font-weight:700;color:var(--gold);font-size:12px}
+.addon b{flex:1;font-weight:600}
+.none{text-align:center;color:var(--muted);font-style:italic;padding:12px 0}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.grid .c2 .colh{margin-top:26px}.pics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none}.pics figure{flex:0 0 78%;scroll-snap-align:center}}
+</style>
+<main id="sections"></main>
+
+<style>
+.bakes{background:var(--maroon);color:var(--cream)}
+.bakes .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(40px,5vw,72px)}
+.bakes h2{font-family:Fraunces,serif;font-style:italic;font-weight:600;font-size:clamp(36px,4.6vw,54px);line-height:1.05;margin:0 0 14px;color:#F6E3BC}
+.bakes p{color:#F1DCC6;font-size:17px;max-width:32em}
+.bakes .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.bakes .btn{background:#DDAE62;color:var(--choc)}
+.bakes .tags span{border:1px solid rgba(246,227,188,.5);padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.duo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:160px 160px 16px 16px;border:3px solid #DDAE62}
+.duo img+img{margin-top:40px}
+@media(max-width:760px){.bakes .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bakes" id="bakes">
+  <div class="scallop down" style="background-color:var(--bg)"></div>
+  <div class="wrap">
+    <div>
+      <h2>From our ovens</h2>
+      <p>Before the snacks and shakes, Bake Way is a bakery. Our cakes and breads are baked fresh, so ask at the counter for today's selection, or call ahead for an order.</p>
+      <div class="tags"><span>Cakes</span><span>Breads</span><span>Cookies</span><span>Puffs</span><span>Pastries</span></div>
+      <a class="btn b-gold" href="tel:+916302611121">Call +91 63026 11121</a>
+    </div>
+    <div class="duo"><img src="img/cake-400.webp" srcset="img/cake-400.webp 400w, img/cake-800.webp 800w" sizes="(max-width:760px) 45vw, 26vw" width="400" height="400" loading="lazy" decoding="async" alt="Chocolate cake with cherries and chocolate shards"><img src="img/bread-400.webp" srcset="img/bread-400.webp 400w, img/bread-800.webp 800w" sizes="(max-width:760px) 45vw, 26vw" width="290" height="260" loading="lazy" decoding="async" alt="Fresh sliced bread, buns and chocolate chip cookies"></div>
+  </div>
+</section>
+
+<style>
+.visit{padding-block:clamp(40px,5vw,72px)}
+.visit h2{font-family:Fraunces,serif;font-style:italic;font-weight:600;font-size:clamp(34px,4.4vw,50px);line-height:1.05;margin:0 0 8px;color:var(--maroon2)}
+.visit .sub{color:var(--muted);margin:0 0 28px;font-size:17px}
+.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,.9fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 22px rgba(62,30,15,.07)}
+.card small{font-weight:700;color:var(--gold);font-size:13px}
+.card h3{font-family:Fraunces,serif;font-size:24px;line-height:1.2;margin:0}
+.card .ln{display:flex;align-items:center;gap:10px;color:var(--muted)}
+.card .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.b-m{background:var(--maroon);color:var(--cream);min-height:44px;padding:0 18px;font-size:15px}
+.b-o{border-color:var(--line);min-height:44px;padding:0 18px;font-size:15px}
+.soc{align-items:center;text-align:center}
+.soc img.qr{width:150px;height:150px;border-radius:10px;border:2px solid var(--maroon);padding:6px;background:#fff}
+.soc .row{display:flex;align-items:center;gap:8px;font-weight:600;text-decoration:none}
+@media(max-width:900px){.vg{grid-template-columns:repeat(2,minmax(0,1fr))}.soc{grid-column:1/-1}}
+@media(max-width:600px){.vg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Visit Bake Way</h2>
+    <p class="sub">Two outlets in Rajahmundry, open 11 am – 10 pm.</p>
+    <div class="vg">
+      <article class="card">
+        <small>Main outlet</small>
+        <h3>Nandam Gani Raju Junction, Rajahmundry</h3>
+        <div class="ln">Phone: <b style="color:var(--ink)">+91 63026 11121</b></div>
+        <div class="acts"><a class="btn b-m" href="tel:+916302611121">Call</a><a class="btn b-o" href="https://www.google.com/maps/search/?api=1&query=Bake+Way+Nandam+Gani+Raju+Junction+Rajahmundry">Open in Maps</a></div>
+      </article>
+      <article class="card">
+        <small>Branch</small>
+        <h3>J N Road, Rajahmundry</h3>
+        <div class="ln">Phone: <b style="color:var(--ink)">77802 45172</b></div>
+        <div class="acts"><a class="btn b-m" href="tel:+917780245172">Call</a><a class="btn b-o" href="https://www.google.com/maps/search/?api=1&query=Bake+Way+J+N+Road+Rajahmundry">Open in Maps</a></div>
+      </article>
+      <article class="card soc">
+        <img class="qr" src="img/qr.jpg" alt="QR code to follow Bake Way">
+        <small>Scan to follow our updates</small>
+        <a class="row" href="https://www.instagram.com/bakeway_cakes/"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.5" cy="7.5" r="1.1" fill="#fff"/></svg>@bakeway_cakes</a>
+        <div class="row"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1877F2"/><path d="M13.4 20v-6.6h2.2l.34-2.6H13.4V9.2c0-.75.21-1.27 1.3-1.27h1.38V5.6c-.24-.03-1.06-.1-2-.1-1.98 0-3.34 1.21-3.34 3.43v1.9H8.5v2.6h2.24V20z" fill="#fff"/></svg>Bake Way Rajahmundry</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--choc);color:#E9D6BF}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-block:28px}
+.foot .logo{background:var(--cream)}
+.foot p{margin:0;font-size:14px;color:#CDB8A4}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}
+.foot nav a{text-decoration:none}
+</style>
+<footer class="foot">
+  <div class="scallop down" style="background-color:var(--bg)"></div>
+  <div class="wrap">
+    <a class="logo" href="#home"><img src="img/logo.webp" alt="Bake Way"></a>
+    <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#bakes">Our bakes</a><a href="#visit">Visit us</a></nav>
+    <p>Prices in ₹. Photos are for illustration; dishes may look different. © Bake Way, Rajahmundry</p>
+  </div>
+</footer>
+
+<script>
+{
+const MENU = [{"id": "chocolate", "title": "Chocolate Bowls", "kicker": "Desserts", "sub": "Warm chocolate sponge, loaded every way", "photos": ["img/p2_1.jpg", "img/p2_2.jpg", "img/p2_3.jpg"], "cols": [{"h": null, "items": [{"n": "Classic Chocolate Truffle Bowl", "p": 120, "d": "Soft chocolate sponge cubes drenched in warm, silky dark chocolate ganache", "k": null, "ph": false}, {"n": "Oreo & Choco Cream Bowl", "p": 130, "d": "Chocolate sponge layered with milk chocolate sauce, crushed Oreo cookies & white choco chips", "k": null, "ph": false}, {"n": "Triple Chocolate Overload Bowl", "p": 140, "d": "Soft chocolate sponge loaded with dark, milk and white chocolate sauces", "k": null, "ph": false}, {"n": "KitKat & Choco Fudge Bowl", "p": 150, "d": "Chocolate sponge cubes with thick fudge sauce and crunchy KitKat chunks", "k": null, "ph": false}, {"n": "Dark Chocolate & Choco Chip Bowl", "p": 150, "d": "Chocolate sponge cubes with rich dark chocolate sauce and dark choco chips", "k": null, "ph": false}]}, {"h": null, "items": [{"n": "Nutella & Hazelnut Crunch Bowl", "p": 160, "d": "Chocolate sponge topped with Nutella and roasted hazelnut/almond crunch", "k": null, "ph": false}, {"n": "Choco Caramel & Almond Bowl", "p": 160, "d": "Chocolate sponge with chocolate sauce, caramel drizzle & toasted almonds", "k": null, "ph": false}, {"n": "Royal Chocolate & Ice Cream Bowl", "p": 190, "d": "Chocolate sponge & choco sauce with a scoop of vanilla ice cream and choco chips", "k": null, "ph": false}, {"n": "Choco Sponge & Brownie Fusion Bowl", "p": 200, "d": "Chocolate sponge and fudgy brownie with chocolate sauce, nuts, choco chips & vanilla ice cream", "k": null, "ph": false}]}]}, {"id": "brownie", "title": "Brownie Bowls", "kicker": "Desserts", "sub": null, "photos": [], "cols": [{"h": null, "items": [{"n": "Brownie with Chocolate Sauce", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Brownie with Choco Chips & Chocolate Sauce", "p": 130, "d": null, "k": null, "ph": false}, {"n": "Brownie with Nuts & Chocolate Sauce", "p": 140, "d": null, "k": null, "ph": false}, {"n": "Brownie with Vanilla Ice Cream", "p": 150, "d": null, "k": null, "ph": false}]}, {"h": null, "items": [{"n": "Brownie with Hot Fudge & Cashew Crunch", "p": 160, "d": null, "k": null, "ph": false}, {"n": "Bake Way Signature Loaded Brownie", "p": 170, "d": null, "k": null, "ph": false}, {"n": "Brownie Choco Overload Bowl", "p": 180, "d": null, "k": null, "ph": false}]}]}, {"id": "fries", "title": "French Fries", "kicker": "Snacks", "sub": "Served in a bowl, made fresh to order", "photos": ["img/p3_1.jpg", "img/p3_2.jpg", "img/p3_3.jpg"], "cols": [{"h": "Classics", "items": [{"n": "Classic Salted Fries", "p": 99, "d": "Crispy golden fries with light salt seasoning", "k": "v", "ph": false}, {"n": "Peri-Peri Masala", "p": 110, "d": "Spicy and tangy peri-peri seasoned fries", "k": "v", "ph": false}, {"n": "Cheesy Melt Fries", "p": 130, "d": "Fries drenched in warm, creamy liquid cheese sauce", "k": "v", "ph": false}, {"n": "Creamy Garlic Mayo", "p": 130, "d": "Fries loaded with rich garlic mayonnaise", "k": "v", "ph": false}, {"n": "Tandoori Spice Fries", "p": 130, "d": "Fries with aromatic tandoori seasoning and sauce", "k": "v", "ph": false}]}, {"h": "Loaded", "items": [{"n": "Loaded Cheesy", "p": 160, "d": "Peri-peri fries topped with generous cheese sauce and peri-peri sprinkle", "k": "v", "ph": false}, {"n": "Veggie Delight", "p": 170, "d": "Fries with sweet corn, capsicum, olives & cheese sauce", "k": "v", "ph": false}, {"n": "Triple Sauce", "p": 180, "d": "Peri-peri fries with creamy cheese, garlic mayo and tandoori mayo", "k": "v", "ph": false}, {"n": "Crispy Fried Chicken", "p": 190, "d": "Golden fries topped with crispy fried chicken chunks & cheese sauce", "k": "n", "ph": false}]}]}, {"id": "chicken", "title": "Crispy Fried Chicken", "kicker": "Chicken", "sub": null, "photos": ["img/u_p4_1.jpg", "img/u_p4_2.jpg", "img/u_p4_3.jpg"], "cols": [{"h": "Chicken Buckets", "items": [{"n": "2 Pc Crispy Chicken Bucket", "p": 160, "d": null, "k": "n", "ph": false}, {"n": "4 Pc Crispy Chicken Bucket", "p": 310, "d": null, "k": "n", "ph": false}, {"n": "6 Pc Crispy Chicken Bucket", "p": 450, "d": null, "k": "n", "ph": false}, {"n": "8 Pc Crispy Chicken Bucket", "p": 580, "d": null, "k": "n", "ph": false}, {"n": "10 Pc Mega Party Bucket", "p": 700, "d": null, "k": "n", "ph": false}, {"n": "Peri-Peri 5 Leg Piece Bucket", "p": 390, "d": null, "k": "n", "ph": false}]}, {"h": "Snacks & Sides", "items": [{"n": "Chicken Popcorn", "p": [120, 170, 250], "d": null, "k": "n", "ph": false, "sz": [["Small", 120], ["Medium", 170], ["Large", 250]]}, {"n": "Hot Wings", "p": [110, 210, 330], "d": null, "k": "n", "ph": false, "sz": [["3 pcs", 110], ["6 pcs", 210], ["10 pcs", 330]]}, {"n": "Chicken Lollipops", "p": [140, 260, 420], "d": null, "k": "n", "ph": false, "sz": [["3 pcs", 140], ["6 pcs", 260], ["10 pcs", 420]]}, {"n": "Boneless Strips", "p": [130, 250], "d": null, "k": "n", "ph": false, "sz": [["3 pcs", 130], ["6 pcs", 250]]}]}]}, {"id": "chicken-combos", "title": "Chicken Combos", "kicker": "Chicken", "sub": "Boxes for one, buckets for the gang", "photos": ["img/u_p5_1.jpg", "img/u_p5_2.jpg"], "cols": [{"h": "Boxes & Meals", "items": [{"n": "Daily Saver Lunch Box", "p": 179, "d": "1 Crispy Pc, 2 Wings, Regular Fries & 200 ml Drink", "k": "n", "ph": false}, {"n": "All Chicken Box", "p": 190, "d": "1 Crispy Pc, 2 Wings, 2 Lollipops & 1 Dip", "k": "n", "ph": false}, {"n": "Popcorn & Wings Box", "p": 210, "d": "Regular Popcorn, 2 Wings, Regular Fries & 200 ml Cold Drink", "k": "n", "ph": false}, {"n": "Crispy Chicken", "p": 220, "d": "1 Crispy Burger, 2 Wings, Regular Fries & 200 ml Cold Drink", "k": "n", "ph": false}, {"n": "Buddy Meal Combo", "p": 299, "d": "2 Crispy Burgers, Medium Fries & 2 × 200 ml Cold Drinks", "k": "n", "ph": false}, {"n": "Popcorn & Strips", "p": 299, "d": "Large Popcorn, 6 Strips & 2 Dips", "k": "n", "ph": false}]}, {"h": "Sharing Buckets", "items": [{"n": "Mingles Bucket", "p": 360, "d": "4 Wings, 2 Lollipops, Regular Popcorn, Medium Fries & 2 Dips", "k": "n", "ph": false}, {"n": "All-In-One Bucket", "p": 480, "d": "2 Crispy Pcs, 4 Wings, 4 Lollipops, 2 Dips & 2 × 200 ml Cold Drinks", "k": "n", "ph": false}, {"n": "Crispy Chicken Party Bowl", "p": 499, "d": "5 Crispy Pcs, 5 Wings, 5 Lollipops/Strips", "k": "n", "ph": false}, {"n": "Big 12 Variety", "p": 560, "d": "6 Crispy Pcs, 6 Wings & 3 Dips", "k": "n", "ph": false}, {"n": "Ultimate Savings", "p": 690, "d": "4 Crispy Pcs, 6 Wings, 4 Lollipops, Large Fries, 3 Dips & 1 L Drink", "k": "n", "ph": false}]}], "addon": ["Regular Popcorn or 2 Crispy Pcs", 79]}, {"id": "combos", "title": "Combo Meals", "kicker": "Value meals", "sub": "Every combo comes with a drink", "photos": ["img/p6_1.jpg", "img/p6_2.jpg", "img/p6_3.jpg"], "cols": [{"h": "Burger Combos", "items": [{"n": "Mini Veg Burger", "p": 99, "d": "1 Mini Veg Burger, French Fries & 200 ml Drink", "k": "v", "ph": false}, {"n": "Mini Chicken Burger", "p": 119, "d": "1 Mini Chicken Burger, French Fries & 200 ml Drink", "k": "n", "ph": false}, {"n": "Veggie Feast", "p": 189, "d": "2 Mini Veg Burgers, French Fries & 2 × 200 ml Drinks", "k": "v", "ph": false}, {"n": "Mixed Double", "p": 209, "d": "1 Mini Veg & 1 Mini Chicken Burger, French Fries & 2 × 200 ml Drinks", "k": "n", "ph": false}, {"n": "Chicken Lovers", "p": 229, "d": "2 Mini Chicken Burgers, French Fries & 2 × 200 ml Drinks", "k": "n", "ph": false}]}, {"h": "Pizza Combos", "items": [{"n": "Mini Veg Pizza", "p": 129, "d": "1 Mini Veg Pizza, 1 Vanilla Pastry & 200 ml Drink", "k": "v", "ph": false}, {"n": "Mini Chicken Pizza", "p": 149, "d": "1 Mini Chicken Pizza, 1 Vanilla Pastry & 200 ml Drink", "k": "n", "ph": false}, {"n": "Double Veg Pizza", "p": 249, "d": "2 Mini Veg Pizzas, 2 Vanilla Pastries & 2 × 200 ml Drinks", "k": "v", "ph": false}, {"n": "Mixed Double", "p": 269, "d": "1 Mini Veg & 1 Mini Chicken Pizza, 2 Vanilla Pastries & 2 × 200 ml Drinks", "k": "n", "ph": false}, {"n": "Double Chicken", "p": 289, "d": "2 Mini Chicken Pizzas, 2 Vanilla Pastries & 2 × 200 ml Drinks", "k": "n", "ph": false}]}]}, {"id": "burgers", "title": "Veg & Chicken Burgers", "kicker": "Burgers", "sub": null, "photos": ["img/p7_1.jpg", "img/p7_2.jpg", "img/p7_3.jpg"], "cols": [{"h": "Veg", "items": [{"n": "Classic Vegetable", "p": 100, "d": "Crispy veg patty, lettuce, onion, tomato & mayonnaise", "k": "v", "ph": false}, {"n": "Paneer Burger", "p": 110, "d": "Spiced paneer patty, fresh lettuce, onion & creamy sauce", "k": "v", "ph": false}, {"n": "Spicy Corn & Cheese", "p": 120, "d": "Corn patty, sweet corn, creamy cheese, lettuce & spicy sauce", "k": "v", "ph": false}, {"n": "Peri Peri Paneer", "p": 130, "d": "Paneer patty tossed in peri peri sauce, lettuce & mayonnaise", "k": "v", "ph": false}]}, {"h": "Chicken", "items": [{"n": "Chicken Patty", "p": 120, "d": "Juicy chicken patty, fresh lettuce, onion & mayonnaise", "k": "n", "ph": false}, {"n": "Crispy Fried Chicken", "p": 130, "d": "Crunchy fried chicken fillet, lettuce, onion & special sauce", "k": "n", "ph": false}, {"n": "Popcorn Chicken", "p": 140, "d": "Popcorn chicken bites, cheese slice, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Chilly Chicken", "p": 150, "d": "Chinese-style chilly chicken gravy, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 150, "d": "Fried chicken in spicy peri peri sauce, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Jalapeno Chicken", "p": 150, "d": "Chicken patty, jalapenos, cheese slice, lettuce & sauce", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 30]}, {"id": "hotdogs", "title": "Hot Dogs", "kicker": "Hot Dogs", "sub": "Soft buns, loaded fillings", "photos": ["img/p8_1.jpg", "img/p8_2.jpg", "img/p8_3.jpg"], "cols": [{"h": "Veg", "items": [{"n": "Classic Veg", "p": 100, "d": "Soft bun, crispy veg sausage, lettuce, onion, tomato sauce & mayonnaise", "k": "v", "ph": false}, {"n": "Cheese & Corn Veg", "p": 120, "d": "Veg patty, sweet corn, creamy cheese, lettuce & mayonnaise", "k": "v", "ph": false}, {"n": "Baked Veggie", "p": 130, "d": "Tomato sauce, onion, capsicum, tomato & cheese, baked", "k": "v", "ph": false}, {"n": "Spicy Paneer", "p": 130, "d": "Masala paneer cubes, capsicum, onion, lettuce & spicy mayonnaise", "k": "v", "ph": false}, {"n": "Peri Peri Paneer", "p": 140, "d": "Paneer tossed in peri peri sauce, lettuce, onion & cheese", "k": "v", "ph": false}, {"n": "Baked Cheese", "p": 150, "d": "Paneer cubes, onion, capsicum & melted cheese, baked", "k": "v", "ph": false}]}, {"h": "Chicken", "items": [{"n": "Classic Chicken", "p": 120, "d": "Juicy chicken sausage, lettuce, onion, mustard, tomato sauce & mayonnaise", "k": "n", "ph": false}, {"n": "Cheesy Chicken", "p": 140, "d": "Chicken sausage, melted cheese, caramelized onions & lettuce", "k": "n", "ph": false}, {"n": "Baked Cheesy Chicken", "p": 150, "d": "Chicken sausage/pieces, onion, capsicum & melted cheese, baked", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 150, "d": "Chicken sausage in peri peri sauce, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Chilly Chicken", "p": 150, "d": "Spicy Chinese-style chilly chicken, capsicum, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Baked Peri Peri Chicken", "p": 150, "d": "Peri peri chicken, onion & melted cheese, baked", "k": "n", "ph": false}, {"n": "Jalapeno & Cheese", "p": 150, "d": "Chicken sausage, jalapenos, melted cheese, lettuce & sauce", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 30]}, {"id": "garlic-bread", "title": "Garlic Bread", "kicker": "Snacks", "sub": "Every order is 4 slices, baked with garlic butter", "photos": ["img/p9_1.jpg", "img/p9_2.jpg", "img/p9_3.jpg"], "cols": [{"h": "Veg", "items": [{"n": "Classic Garlic", "p": 90, "d": "Herb garlic butter, toasted bread & mild seasoning", "k": "v", "ph": false}, {"n": "Cheesy Garlic", "p": 110, "d": "Melted cheese, garlic butter & oregano", "k": "v", "ph": false}, {"n": "Spicy Corn & Cheese", "p": 130, "d": "Sweet corn, creamy cheese, garlic butter & chilli flakes", "k": "v", "ph": false}, {"n": "Paneer Garlic", "p": 130, "d": "Spiced paneer cubes, garlic butter, capsicum & cheese", "k": "v", "ph": false}, {"n": "Cheese Corn & Jalapeno", "p": 140, "d": "Sweet corn, jalapenos, garlic butter & melted cheese", "k": "v", "ph": false}, {"n": "Peri Peri Paneer & Corn", "p": 150, "d": "Peri peri paneer, sweet corn, garlic butter & cheese", "k": "v", "ph": false}]}, {"h": "Chicken", "items": [{"n": "Chicken Garlic", "p": 140, "d": "Juicy chicken pieces, garlic butter, cheese & herbs", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 150, "d": "Spicy peri peri chicken, garlic butter & melted cheese", "k": "n", "ph": false}, {"n": "Spicy Chicken & Cheese", "p": 160, "d": "Spiced chicken, jalapenos, garlic butter & melted cheese", "k": "n", "ph": false}, {"n": "Chilly Chicken", "p": 160, "d": "Spicy chilly chicken, capsicum, garlic butter & cheese", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 30]}, {"id": "sandwiches", "title": "Sandwiches", "kicker": "Sandwiches", "sub": "Toasted golden, served hot", "photos": ["img/p10_1.jpg", "img/p10_2.jpg", "img/p10_3.jpg"], "cols": [{"h": "Veg", "items": [{"n": "Classic Cheese", "p": 80, "d": "Toasted bread, melted cheese & butter", "k": "v", "ph": false}, {"n": "Classic Vegetable", "p": 90, "d": "Fresh cucumber, tomato, onion, spicy chutney & butter", "k": "v", "ph": false}, {"n": "Spicy Corn & Cheese", "p": 110, "d": "Sweet corn, cheese, green chillies & spices", "k": "v", "ph": false}, {"n": "Paneer Sandwich", "p": 110, "d": "Spiced paneer, onion, capsicum & green chutney", "k": "v", "ph": false}, {"n": "Special Veggie", "p": 120, "d": "Assorted veggies, extra cheese & special sauce", "k": "v", "ph": false}, {"n": "Peri Peri Paneer", "p": 130, "d": "Paneer in spicy peri peri sauce, onion & capsicum", "k": "v", "ph": false}, {"n": "Corn & Mushroom", "p": 130, "d": "Sweet corn, mushroom, cheese & mild spices", "k": "v", "ph": false}]}, {"h": "Chicken", "items": [{"n": "Classic Chicken", "p": 110, "d": "Shredded chicken, mayo, pepper & butter", "k": "n", "ph": false}, {"n": "Sweet Corn Chicken", "p": 130, "d": "Chicken, sweet corn, mayo & spices", "k": "n", "ph": false}, {"n": "Popcorn Chicken", "p": 140, "d": "Crispy popcorn chicken, mayo & sauces", "k": "n", "ph": false}, {"n": "Chilly Chicken", "p": 140, "d": "Spicy chilli chicken, capsicum & onion", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 150, "d": "Chicken in peri peri sauce, onion & mayo", "k": "n", "ph": false}, {"n": "Jalapeno Chicken", "p": 150, "d": "Chicken, jalapenos, cheese & sauce", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 30]}, {"id": "veg-pizzas", "title": "Veg Pizzas", "kicker": "Pizza", "sub": null, "photos": ["img/p11_1.jpg", "img/p11_2.jpg", "img/p11_3.jpg"], "cols": [{"h": null, "items": [{"n": "Margherita", "p": 160, "d": "Cheese, tomato sauce & extra mozzarella", "k": "v", "ph": false}, {"n": "Cheese & Chilli", "p": 170, "d": "Mozzarella cheese & spicy chilli flakes", "k": "v", "ph": false}, {"n": "Classic Veg", "p": 180, "d": "Onion, capsicum & tomato", "k": "v", "ph": false}, {"n": "Sweet Corn", "p": 200, "d": "Sweet corn & mozzarella", "k": "v", "ph": false}, {"n": "Hawaiian Jalapeno", "p": 200, "d": "Pineapple, jalapenos, corn & cheese", "k": "v", "ph": false}, {"n": "Paneer", "p": 220, "d": "Paneer cubes, onion & capsicum", "k": "v", "ph": false}, {"n": "Babycorn", "p": 220, "d": "Babycorn, capsicum & cheese", "k": "v", "ph": false}, {"n": "Mushroom", "p": 220, "d": "Fresh mushroom & onion", "k": "v", "ph": false}]}, {"h": null, "items": [{"n": "Corn & Mushroom", "p": 220, "d": "Sweet corn, mushroom, onion & cheese", "k": "v", "ph": false}, {"n": "Veg. Delight", "p": 230, "d": "Onion, capsicum, tomato, corn & olives", "k": "v", "ph": false}, {"n": "Veg. Supreme", "p": 230, "d": "Onion, capsicum, mushroom, jalapenos & veggies", "k": "v", "ph": false}, {"n": "Paneer Temptation", "p": 230, "d": "Spicy paneer, capsicum, onion & extra cheese", "k": "v", "ph": false}, {"n": "Peri Peri Paneer", "p": 240, "d": "Spicy peri peri sauce & marinated paneer", "k": "v", "ph": false}, {"n": "Farmhouse Special", "p": 250, "d": "Capsicum, tomato, onion, mushroom & corn", "k": "v", "ph": false}, {"n": "Mexican Green Wave", "p": 250, "d": "Jalapenos, onion, capsicum & Mexican herbs", "k": "v", "ph": false}, {"n": "Four Cheese", "p": 260, "d": "A blend of four special cheeses", "k": "v", "ph": false}]}], "addon": ["Extra Cheese", 40]}, {"id": "chicken-pizzas", "title": "Chicken Pizzas", "kicker": "Pizza", "sub": null, "photos": ["img/p12_1.jpg", "img/p12_2.jpg", "img/p12_3.jpg"], "cols": [{"h": null, "items": [{"n": "Classic Chicken", "p": 200, "d": "Boiled chicken, onion & cheese", "k": "n", "ph": false}, {"n": "Chicken Hawaiian", "p": 210, "d": "Boiled chicken & sweet pineapple", "k": "n", "ph": false}, {"n": "Sizzling Chicken", "p": 220, "d": "Boiled chicken with spicy sauce & pepper", "k": "n", "ph": false}, {"n": "Sweet Corn Chicken", "p": 230, "d": "Chicken, sweet corn & mozzarella", "k": "n", "ph": false}, {"n": "Popcorn Chicken", "p": 250, "d": "Crunchy popcorn chicken & cheese", "k": "n", "ph": false}]}, {"h": null, "items": [{"n": "Chilly Chicken", "p": 250, "d": "Chinese-style chilly chicken & capsicum", "k": "n", "ph": false}, {"n": "Jalapeno Chicken", "p": 250, "d": "Chicken, jalapenos & cheese", "k": "n", "ph": false}, {"n": "Chicken Schezwan", "p": 250, "d": "Schezwan sauce & chicken", "k": "n", "ph": false}, {"n": "Garlic Chicken", "p": 250, "d": "Garlic-flavoured chicken & herbs", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 270, "d": "Juicy chicken with spicy peri peri sauce", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 40]}, {"id": "frankies", "title": "Frankies", "kicker": "Wraps", "sub": "Soft wraps, rolled to order", "photos": ["img/p13_1.jpg", "img/p13_2.jpg", "img/p13_3.jpg"], "cols": [{"h": "Veg", "items": [{"n": "Classic Veg", "p": 120, "d": "Aloo patty, lettuce, onion, mayonnaise & spices", "k": "v", "ph": false}, {"n": "Sweet Corn Veg", "p": 130, "d": "Sweet corn, lettuce, onion & mayonnaise", "k": "v", "ph": false}, {"n": "Classic Paneer", "p": 140, "d": "Plain paneer cubes, lettuce, onion & mayonnaise", "k": "v", "ph": false}, {"n": "Corn & Mushroom", "p": 140, "d": "Sweet corn, mushrooms, lettuce, onion & mayonnaise", "k": "v", "ph": false}, {"n": "Spicy Paneer", "p": 150, "d": "Masala paneer, lettuce, capsicum, onion, spicy sauce & mayonnaise", "k": "v", "ph": false}, {"n": "Peri Peri Paneer", "p": 160, "d": "Paneer in peri peri sauce, lettuce & onion", "k": "v", "ph": false}]}, {"h": "Chicken", "items": [{"n": "Classic Chicken", "p": 160, "d": "Boiled chicken, lettuce, onion, masala, sauces & mayonnaise", "k": "n", "ph": false}, {"n": "Sweet Corn Chicken", "p": 170, "d": "Boiled chicken, sweet corn, lettuce & mayonnaise", "k": "n", "ph": false}, {"n": "Popcorn Chicken", "p": 170, "d": "Popcorn chicken, lettuce, onion, sauces & mayonnaise", "k": "n", "ph": false}, {"n": "Chilly Chicken", "p": 180, "d": "Chilly chicken gravy, lettuce, capsicum & mayonnaise", "k": "n", "ph": false}, {"n": "Jalapeno Chicken", "p": 190, "d": "Chicken, jalapenos, lettuce, cheese & mayonnaise", "k": "n", "ph": false}, {"n": "Peri Peri Chicken", "p": 190, "d": "Peri peri chicken, lettuce & spicy sauce", "k": "n", "ph": false}, {"n": "Schezwan Chicken", "p": 190, "d": "Schezwan sauce, boiled chicken, lettuce & mayonnaise", "k": "n", "ph": false}]}], "addon": ["Extra Cheese", 30]}, {"id": "ice-cream", "title": "Ice Cream & Shakes", "kicker": "Cool down", "sub": null, "photos": ["img/p14_1.jpg", "img/p14_2.jpg", "img/p14_3.jpg"], "cols": [{"h": "Ice Cream", "label": "Per scoop", "items": [{"n": "Bean Vanilla", "p": 60, "d": null, "k": null, "ph": false}, {"n": "Strawberry", "p": 60, "d": null, "k": null, "ph": false}, {"n": "Pineapple", "p": 60, "d": null, "k": null, "ph": false}, {"n": "Pista", "p": 60, "d": null, "k": null, "ph": false}, {"n": "Butterscotch", "p": 70, "d": null, "k": null, "ph": false}, {"n": "Chocolate", "p": 70, "d": null, "k": null, "ph": false}, {"n": "Blackcurrant", "p": 70, "d": null, "k": null, "ph": false}, {"n": "Belgian Dark Chocolate", "p": 80, "d": null, "k": null, "ph": false}, {"n": "American Dry Fruit", "p": 80, "d": null, "k": null, "ph": false}]}, {"h": "Milk Shakes", "label": "Regular / Thick", "items": [{"n": "Vanilla", "p": [120, 150], "d": null, "k": null, "ph": false}, {"n": "Strawberry", "p": [130, 160], "d": null, "k": null, "ph": false}, {"n": "Pineapple", "p": [130, 160], "d": null, "k": null, "ph": false}, {"n": "Butterscotch", "p": [130, 160], "d": null, "k": null, "ph": false}, {"n": "Blackcurrant", "p": [130, 160], "d": null, "k": null, "ph": false}, {"n": "Pista", "p": [140, 170], "d": null, "k": null, "ph": false}, {"n": "Chocolate", "p": [140, 170], "d": null, "k": null, "ph": false}, {"n": "Belgian Dark Chocolate", "p": [150, 170], "d": null, "k": null, "ph": false}, {"n": "American Dry Fruit", "p": [150, 170], "d": null, "k": null, "ph": false}]}]}, {"id": "beverages", "title": "Beverages", "kicker": "Drinks", "sub": null, "photos": ["img/mocktails.jpg", "img/sodapops.jpg"], "cols": [{"h": "Mocktails", "label": "₹120 each", "items": [{"n": "Sky Blue", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Pink Beauty", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Green Land", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Blood Orange", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Spicy Queen", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Passion Fruit King", "p": 120, "d": null, "k": null, "ph": false}, {"n": "Mint Couils", "p": 120, "d": null, "k": null, "ph": false}]}, {"h": "Sodapops", "label": "₹90 each", "items": [{"n": "Vanilla", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Strawberry", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Pineapple", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Blackcurrant", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Blueberry", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Mango", "p": 90, "d": null, "k": null, "ph": false}, {"n": "Fountain drink · Coca-Cola (300 ml)", "p": 40, "d": null, "k": null, "ph": false}, {"n": "Fountain drink · Fanta (300 ml)", "p": 40, "d": null, "k": null, "ph": false}, {"n": "Fountain drink · Sprite (300 ml)", "p": 40, "d": null, "k": null, "ph": false}, {"n": "Fountain drink · Thums Up (300 ml)", "p": 40, "d": null, "k": null, "ph": false}]}]}];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IMG = {"avg": {"img/bread.jpg": "#dd9b5a", "img/cake.jpg": "#ac7550", "img/p10_1.jpg": "#ad8b62", "img/p10_2.jpg": "#73614d", "img/p10_3.jpg": "#625633", "img/p11_1.jpg": "#835b3e", "img/p11_2.jpg": "#6a3512", "img/p11_3.jpg": "#b28059", "img/p12_1.jpg": "#af7b4f", "img/p12_2.jpg": "#bc9e84", "img/p12_3.jpg": "#775239", "img/p13_1.jpg": "#b97f56", "img/p13_2.jpg": "#534236", "img/p13_3.jpg": "#7e6952", "img/p14_1.jpg": "#e1d9d2", "img/p14_2.jpg": "#e2d6d2", "img/p14_3.jpg": "#664d3d", "img/p2_1.jpg": "#77695e", "img/p2_2.jpg": "#968c84", "img/p2_3.jpg": "#9d8877", "img/p3_1.jpg": "#2e2014", "img/p3_2.jpg": "#886c52", "img/p3_3.jpg": "#97752e", "img/p6_1.jpg": "#a1896a", "img/p6_2.jpg": "#69472c", "img/p6_3.jpg": "#2f2415", "img/p7_1.jpg": "#573e1d", "img/p7_2.jpg": "#4a3820", "img/p7_3.jpg": "#5e4d3a", "img/p8_1.jpg": "#a87852", "img/p8_2.jpg": "#8a9271", "img/p8_3.jpg": "#b38057", "img/p9_1.jpg": "#685954", "img/p9_2.jpg": "#b8854e", "img/p9_3.jpg": "#685643", "img/u_p4_1.jpg": "#cc9f72", "img/u_p4_2.jpg": "#4f351f", "img/u_p4_3.jpg": "#d7ac7b", "img/u_p5_1.jpg": "#73686f", "img/u_p5_2.jpg": "#6b472b", "img/mocktails.jpg": "#81815f", "img/sodapops.jpg": "#a8816e"}, "dims": {"img/bread.jpg": [290, 260], "img/cake.jpg": [400, 400], "img/p10_1.jpg": [720, 540], "img/p10_2.jpg": [720, 540], "img/p10_3.jpg": [720, 540], "img/p11_1.jpg": [720, 540], "img/p11_2.jpg": [720, 540], "img/p11_3.jpg": [720, 540], "img/p12_1.jpg": [720, 540], "img/p12_2.jpg": [720, 540], "img/p12_3.jpg": [720, 540], "img/p13_1.jpg": [720, 540], "img/p13_2.jpg": [720, 540], "img/p13_3.jpg": [720, 540], "img/p14_1.jpg": [720, 540], "img/p14_2.jpg": [720, 540], "img/p14_3.jpg": [720, 540], "img/p2_1.jpg": [720, 540], "img/p2_2.jpg": [720, 540], "img/p2_3.jpg": [720, 540], "img/p3_1.jpg": [720, 540], "img/p3_2.jpg": [720, 540], "img/p3_3.jpg": [720, 540], "img/p6_1.jpg": [720, 540], "img/p6_2.jpg": [720, 540], "img/p6_3.jpg": [720, 540], "img/p7_1.jpg": [720, 540], "img/p7_2.jpg": [720, 540], "img/p7_3.jpg": [720, 540], "img/p8_1.jpg": [720, 540], "img/p8_2.jpg": [720, 540], "img/p8_3.jpg": [720, 540], "img/p9_1.jpg": [720, 540], "img/p9_2.jpg": [720, 540], "img/p9_3.jpg": [720, 540], "img/u_p4_1.jpg": [720, 540], "img/u_p4_2.jpg": [720, 405], "img/u_p4_3.jpg": [720, 540], "img/u_p5_1.jpg": [636, 508], "img/u_p5_2.jpg": [720, 391], "img/mocktails.jpg": [425, 347], "img/sodapops.jpg": [488, 330]}};
+const b = p => p.replace(/\.(jpe?g|png)$/i, '');
+window.BW = { MENU, b };
+const rs = '<span class="rs">₹</span>';
+const price = p => Array.isArray(p) ? p.map(x => rs + x).join('<em>/</em>') : rs + p;
+const item = (it, last) => `<div class="it${last ? ' last' : ''}" data-k="${it.k || ''}">${it.k ? `<span class="mk ${it.k}" role="img" aria-label="${it.k === 'v' ? 'Veg' : 'Non-veg'}"></span>` : ''}<div class="r"><div class="t"><span class="n">${esc(it.n)}${it.ph ? ' <span class="tbc">(name to confirm)</span>' : ''}</span>${it.sz ? '' : `<span class="dot"></span><span class="p">${price(it.p)}</span>`}</div>${it.sz ? `<div class="szs">${it.sz.map(([l, v]) => `<div><small>${esc(l)}</small><b>${rs}${v}</b></div>`).join('')}</div>` : ''}${it.d ? `<p class="d">${esc(it.d)}</p>` : ''}</div></div>`;
+const col = (c, i) => `<div class="c${i + 1}">${c.h ? `<h3 class="colh">${esc(c.h)}${c.label ? `<small>${esc(c.label).replace('₹', rs)}</small>` : ''}</h3>` : ''}${c.items.map((it, j) => item(it, j === c.items.length - 1)).join('')}</div>`;
+document.getElementById('sections').innerHTML = MENU.map((s, i) => `<section class="sec" id="${s.id}" data-sec><div class="wrap">
+<div class="head">${s.kicker ? `<div class="kick">${esc(s.kicker)}</div>` : ''}<div class="rib">${esc(s.title)}</div>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}</div>
+${s.photos.length ? `<div class="pics" style="--n:${s.photos.length};--mw:${s.photos.length * 360}px">${s.photos.map((p, k) => `<figure style="--ph:${IMG.avg[p] || 'var(--bg2)'}"><button class="zoom" type="button" data-s="${s.id}" data-i="${k}" aria-label="Enlarge photo ${k + 1} of ${esc(s.title)}"><img src="${b(p)}-400.webp" srcset="${b(p)}-400.webp 400w, ${b(p)}-800.webp 800w" sizes="(max-width:640px) 40vw, (max-width:760px) 30vw, 360px" width="${(IMG.dims[p] || [4, 3])[0]}" height="${(IMG.dims[p] || [4, 3])[1]}" loading="lazy" decoding="async" alt="${esc(s.title)}"><span class="zi" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span></button></figure>`).join('')}</div>` : ''}
+<div class="grid">${s.cols.map(col).join('')}</div>
+<p class="none" hidden>No veg items in this section.</p>
+${s.addon ? `<div class="addon"><small>Add-on</small><b>${esc(s.addon[0])}</b><span class="p" style="color:var(--maroon2);font-weight:700">${price(s.addon[1])}</span></div>` : ''}
+</div></section>`).join('');
+document.getElementById('chips').innerHTML = MENU.map(s => `<a class="chip" href="#${s.id}" data-id="${s.id}">${esc(s.title)}</a>`).join('');
+void MENU.reduce((a, s) => a + s.cols.reduce((b, c) => b + c.items.length, 0), 0);
+const veg = document.getElementById('veg');
+const chips = [...document.querySelectorAll('.chip')];
+const secs = [...document.querySelectorAll('[data-sec]')];
+const ids = MENU.map(s => s.id);
+const vegIds = MENU.filter(s => s.cols.some(c => c.items.some(it => it.k !== 'n'))).map(s => s.id);
+let vegOn = false, cur = null;
+const avail = () => vegOn ? vegIds : ids;
+const rail = document.getElementById('chips'), pv = document.getElementById('prev'), nx = document.getElementById('next');
+const arrows = () => { pv.disabled = rail.scrollLeft < 4; nx.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 4; };
+rail.addEventListener('scroll', arrows);
+pv.addEventListener('click', () => rail.scrollBy({ left: -rail.clientWidth * 0.7 }));
+nx.addEventListener('click', () => rail.scrollBy({ left: rail.clientWidth * 0.7 }));
+window.addEventListener('resize', arrows);
+const offset = () => (document.querySelector('.nav')?.offsetHeight || 0) + (document.querySelector('.cats')?.offsetHeight || 0);
+let lock = 0;
+const mark = id => {
+  if (id === cur) return; cur = id;
+  chips.forEach(c => { const on = c.dataset.id === id; c.classList.toggle('on', on); if (on) { c.setAttribute('aria-current', 'true'); rail.scrollTo({ left: c.offsetLeft - rail.clientWidth / 2 + c.offsetWidth / 2 }); } else c.removeAttribute('aria-current'); });
+  setTimeout(arrows, 350);
+};
+let settle = 0;
+const go = (id, smooth) => {
+  const list = avail(); if (!list.includes(id)) id = list[0];
+  const el = document.getElementById(id);
+  const target = () => el.getBoundingClientRect().top + window.scrollY - offset() + 1;
+  const y = Math.max(0, target());
+  if (Math.abs(y - window.scrollY) > 2500) smooth = false;
+  cur = null; mark(id);
+  lock = Date.now() + 4000;
+  window.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'instant' });
+  clearInterval(settle);
+  let last = -1, still = 0, t0 = Date.now();
+  settle = setInterval(() => {
+    const s = window.scrollY;
+    still = Math.abs(s - last) < 1 ? still + 1 : 0; last = s;
+    if (still >= 2 || Date.now() - t0 > 3000) {
+      clearInterval(settle);
+      const d = target() - window.scrollY;
+      if (Math.abs(d) > 2) window.scrollTo({ top: Math.max(0, target()), behavior: 'instant' });
+      lock = Date.now() + 150;
+    }
+  }, 70);
+};
+const spy = () => {
+  if (Date.now() < lock) return;
+  const line = offset() + 24; let best = null;
+  for (const s of secs) { if (s.classList.contains('gone')) continue; if (s.getBoundingClientRect().top <= line) best = s.id; else break; }
+  mark(best || avail()[0]);
+};
+let ticking = false;
+window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; spy(); }); } }, { passive: true });
+const stripe = () => { let k = 0; secs.forEach(s => { if (!s.classList.contains('gone')) { s.classList.toggle('alt', k % 2 === 1); k++; } }); };
+const applyVeg = on => {
+  vegOn = on;
+  veg.setAttribute('aria-pressed', on);
+  document.body.classList.toggle('veg-on', on);
+  chips.forEach(c => c.classList.toggle('off', on && !vegIds.includes(c.dataset.id)));
+  secs.forEach(sec => {
+    sec.classList.toggle('gone', on && !vegIds.includes(sec.id));
+    sec.querySelectorAll('.it').forEach(it => it.classList.toggle('hide', on && it.dataset.k === 'n'));
+    sec.querySelector('.none').hidden = true;
+    sec.querySelectorAll('.grid > div').forEach(c => { const vis = [...c.querySelectorAll('.it:not(.hide)')]; c.style.display = on && !vis.length ? 'none' : ''; c.querySelectorAll('.it').forEach(x => x.classList.remove('last')); if (vis.length) vis[vis.length - 1].classList.add('last'); });
+    const g = sec.querySelector('.grid'); const cols = [...g.children].filter(c => c.style.display !== 'none').length; g.style.gridTemplateColumns = cols === 1 ? 'minmax(0,1fr)' : '';
+  });
+  stripe();
+  try { localStorage.setItem('bw-veg', on ? '1' : '0'); } catch (e) {}
+  cur = null; spy();
+};
+veg.addEventListener('click', () => { const menuTop = document.getElementById('sections').getBoundingClientRect().top < offset(); applyVeg(!vegOn); if (menuTop && cur) go(cur, false); });
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href').slice(1);
+  if (ids.includes(id)) { e.preventDefault(); go(id, true); try { history.replaceState(null, '', '#' + id); } catch (err) {} }
+});
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (ids.includes(h)) go(h, true); });
+const h0 = location.hash.slice(1);
+let saved = false; try { saved = localStorage.getItem('bw-veg') === '1'; } catch (e) {}
+applyVeg(saved);
+if (ids.includes(h0)) setTimeout(() => go(h0, false), 80); else mark(avail()[0]);
+}
+</script>
+
+<style id="mobile">
+/* ---------- Phone layout ---------- */
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding-inline:18px}
+  /* nav */
+  .nav .wrap{min-height:58px}
+  .logo{padding:4px 0}
+  .logo img{height:34px}
+  .call{min-height:40px;padding:0 14px;font-size:14px;gap:8px}
+  /* hero */
+  .hero .in{padding:22px 18px 0}
+  .hlogo{padding:4px 10px}
+  .hlogo img{height:78px}
+  .hero h1{font-size:32px;margin-top:10px;padding:7px 46px 11px}
+  .tag{font-size:13px;gap:6px 10px;margin-top:12px}
+  .spread{margin-top:2px}
+  .icons{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 24px}
+  .ic{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 4px 10px;gap:6px}
+  .ic svg{width:34px;height:34px}
+  .ic span{font-size:13px}
+  .ctas{width:100%;flex-direction:column;gap:10px;margin-bottom:26px}
+  .ctas .btn{justify-content:center;width:100%}
+  .cband .in2{padding:18px 18px 22px}
+  .ocs{gap:12px}
+  .oc{padding:14px 14px 16px;gap:4px}
+  .oa{font-size:18px}
+  .op{font-size:16px;min-height:42px}
+  .cline{font-size:13px;gap:6px 12px}
+  /* category bar */
+  .cats{top:58px}
+  .cats .wrap{gap:8px;padding-block:8px}
+  .chip{padding:8px 14px;font-size:13.5px}
+  /* sections */
+  .sec{padding-block:34px 30px}
+  .head{margin-bottom:20px}
+  .kick{font-size:12px;margin-bottom:8px}
+  .head .rib{font-size:27px;padding:5px 38px 8px}
+  .head p{font-size:15.5px;margin-top:8px}
+  .pics{gap:12px;margin:0 -18px 22px;padding:0 18px 6px}
+  .pics figure{flex:0 0 72%;padding:5px;border-radius:16px}
+  .pics img{border-radius:12px}
+  /* sub-headings */
+  .colh{font-size:19px;border-bottom:0;padding:0 2px 2px;margin:6px 0 4px;position:relative}
+  .colh::after{content:"";position:absolute;left:2px;bottom:-4px;width:42px;height:2px;background:var(--gold);border-radius:2px}
+  .grid .c2 .colh{margin-top:28px}
+  /* items as airy cards */
+  .it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px 14px;margin-top:10px;gap:10px;box-shadow:0 1px 2px rgba(62,30,15,.04)}
+  .it.last{border-bottom:1px solid var(--line)}
+  .it .t{align-items:flex-start;justify-content:space-between;gap:12px}
+  .it .dot{display:none}
+  .it .n{font-size:15.5px;line-height:1.35}
+  .it .p{font-size:14.5px;line-height:1;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--maroon) 9%,transparent)}
+  .it .d{font-size:13.5px;line-height:1.5;margin-top:5px}
+  .mk{margin-top:4px}
+  .szs{max-width:none;gap:8px;margin-top:12px}
+  .szs div{padding:8px 4px;background:var(--bg)}
+  .addon{margin-top:14px;padding:12px 14px;gap:10px;flex-wrap:wrap}
+  /* bakes + visit */
+  .bakes .wrap{padding-block:38px;gap:24px}
+  .bakes h2{font-size:34px}
+  .bakes p{font-size:15.5px}
+  .visit{padding-block:38px}
+  .visit h2{font-size:32px}
+  .visit .sub{font-size:15.5px;margin-bottom:20px}
+  .vg{gap:14px}
+  .card{padding:18px;border-radius:16px}
+  .card h3{font-size:21px}
+  .card .acts .btn{flex:1;justify-content:center}
+}
+@media (max-width:360px){
+  .hero h1{font-size:28px}
+  .icons{gap:8px}
+  .head .rib{font-size:24px}
+}
+</style>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <div class="lb-in">
+    <img id="lbimg" alt="" decoding="async">
+    <p class="lb-cap"><span id="lbt"></span> <span id="lbn"></span></p>
+    <button class="lb-x" type="button" aria-label="Close" data-close>×</button>
+    <button class="lb-a lb-p" type="button" aria-label="Previous photo">‹</button>
+    <button class="lb-a lb-n" type="button" aria-label="Next photo">›</button>
+  </div>
+</dialog>
+<style>
+.pics figure{background:var(--card)}
+.zoom{all:unset;display:block;position:relative;cursor:zoom-in;border-radius:13px;overflow:hidden;background:var(--ph,var(--bg2))}
+.zoom:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.zoom img{height:auto;transition:transform .35s ease}
+@media (hover:hover){.zoom:hover img{transform:scale(1.04)}}
+.zi{position:absolute;right:8px;bottom:8px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(255,253,248,.92);color:var(--maroon);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+#lb{padding:0;border:0;background:transparent;max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;margin:0;overscroll-behavior:contain}
+#lb::backdrop{background:rgba(20,8,4,.88);backdrop-filter:blur(4px)}
+.lb-in{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:56px 12px 24px;touch-action:pan-y}
+#lbimg{max-width:min(100%,980px);max-height:calc(100dvh - 140px);width:auto;height:auto;border-radius:14px;object-fit:contain;box-shadow:0 20px 50px rgba(0,0,0,.5);transition:opacity .2s}
+#lbimg.ld{opacity:.35}
+.lb-cap{margin:0;color:#F3DDB5;font-family:Fraunces,serif;font-style:italic;font-size:18px;text-align:center}
+.lb-cap #lbn{font:600 13px "DM Sans",sans-serif;font-style:normal;color:#CDB8A4;margin-left:6px}
+.lb-x,.lb-a{position:absolute;border:0;cursor:pointer;display:grid;place-items:center;background:rgba(255,253,248,.14);color:#fff;border-radius:50%;font:400 30px/1 "DM Sans",sans-serif;backdrop-filter:blur(6px)}
+.lb-x{top:12px;right:12px;width:44px;height:44px}
+.lb-a{top:50%;transform:translateY(-50%);width:48px;height:48px;font-size:34px}
+.lb-p{left:12px}.lb-n{right:12px}
+.lb-x:hover,.lb-a:hover{background:rgba(255,253,248,.26)}
+.lb-x:focus-visible,.lb-a:focus-visible{outline:3px solid var(--gold)}
+@media (max-width:640px){.lb-a{top:auto;bottom:18px;transform:none;width:44px;height:44px}.lb-p{left:calc(50% - 56px)}.lb-n{right:calc(50% - 56px)}.lb-in{padding-bottom:80px}#lbimg{max-height:calc(100dvh - 190px)}}
+@media (max-width:640px){
+  .pics{gap:10px;margin:0 -18px 20px;padding:0 18px 4px;scroll-padding-inline:18px}
+  .pics figure{flex:0 0 40%;padding:3px;border-radius:13px;scroll-snap-align:start}
+  .pics img{aspect-ratio:1/1;border-radius:10px}
+  .zoom{border-radius:10px}
+  .zi{width:24px;height:24px;right:6px;bottom:6px}.zi svg{width:13px;height:13px}
+  .duo img{border-radius:120px 120px 14px 14px}
+}
+@media (min-width:641px) and (max-width:760px){.pics figure{flex:0 0 31%;scroll-snap-align:start}}
+@media (prefers-reduced-motion:reduce){.zoom img,#lbimg{transition:none}}
+</style>
+<script>
+(() => {
+  const { MENU, b } = window.BW || {}; if (!MENU) return;
+  const lb = document.getElementById('lb'), im = document.getElementById('lbimg'), cap = document.getElementById('lbt'), num = document.getElementById('lbn');
+  if (!lb || typeof lb.showModal !== 'function') return;
+  let list = [], k = 0, title = '';
+  const show = i => {
+    k = (i + list.length) % list.length; const p = b(list[k]);
+    im.classList.add('ld');
+    im.onload = () => im.classList.remove('ld');
+    im.srcset = `${p}-400.webp 400w, ${p}-800.webp 800w`; im.sizes = 'min(100vw, 980px)'; im.src = `${p}-800.webp`;
+    im.alt = `${title} photo ${k + 1}`; cap.textContent = title; num.textContent = `${k + 1} / ${list.length}`;
+    lb.querySelectorAll('.lb-a').forEach(x => x.hidden = list.length < 2);
+    const nx = b(list[(k + 1) % list.length]); const pre = new Image(); pre.srcset = `${nx}-400.webp 400w, ${nx}-800.webp 800w`; pre.sizes = 'min(100vw, 980px)';
+  };
+  document.addEventListener('click', e => {
+    const z = e.target.closest('.zoom'); if (!z) return;
+    const s = MENU.find(x => x.id === z.dataset.s); if (!s) return;
+    list = s.photos; title = s.title; show(+z.dataset.i); lb.showModal(); document.documentElement.style.overflow = 'hidden';
+  });
+  lb.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-in') || e.target.hasAttribute('data-close')) lb.close(); });
+  lb.querySelector('.lb-p').addEventListener('click', () => show(k - 1));
+  lb.querySelector('.lb-n').addEventListener('click', () => show(k + 1));
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(k - 1); if (e.key === 'ArrowRight') show(k + 1); });
+  let x0 = null, y0 = 0;
+  lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  lb.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(k + (dx < 0 ? 1 : -1)); else if (dy > 90) lb.close(); });
+})();
+</script>
+
+<style id="compact">
+/* compact phone menu: list like the printed menu */
+@media (max-width:640px){
+  .sec{padding-block:26px 22px}
+  .head{margin-bottom:14px}
+  .kick{font-size:11px;margin-bottom:6px}
+  .head .rib{font-size:24px;padding:4px 34px 7px}
+  .head p{font-size:14px;margin-top:6px}
+  .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px;padding:0;overflow:visible}
+  .pics figure{flex:none;padding:2px;border-radius:11px}
+  .pics img{aspect-ratio:1/1;border-radius:9px}
+  .zoom{border-radius:9px}
+  .zi{width:22px;height:22px;right:5px;bottom:5px}.zi svg{width:12px;height:12px}
+  .colh{font-size:17px;margin:4px 0 2px;padding:0 0 6px;border-bottom:1.5px solid var(--gold)}
+  .colh::after{display:none}
+  .grid .c2 .colh{margin-top:18px}
+  .it{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:9px 0 10px;margin:0;gap:9px}
+  .it.last{border-bottom:0}
+  .it .t{align-items:baseline;gap:8px}
+  .it .n{font-size:15px;line-height:1.3}
+  .it .p{background:none;padding:0;font-size:15px;border-radius:0}
+  .it .d{font-size:13px;line-height:1.4;margin-top:2px}
+  .mk{margin-top:3px;width:12px;height:12px}
+  .szs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:7px}
+  .szs div{padding:5px 2px}
+  .szs small{font-size:12px}
+  .szs b{font-size:14.5px}
+  .addon{margin-top:10px;padding:9px 12px}
+  .none{padding:6px 0}
+}
+</style>
+</body>
+</html>
