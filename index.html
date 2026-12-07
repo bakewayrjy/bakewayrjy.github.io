@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#8E1B22">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bake Way Rajahmundry</title>
 <link rel="preload" as="image" href="img/heroc-980.webp" imagesrcset="img/heroc-640.webp 640w, img/heroc-980.webp 980w" imagesizes="(max-width:1180px) 100vw, 1180px" fetchpriority="high">
@@ -16,11 +18,11 @@
    TYPE Fraunces (italic display) + DM Sans; Noto Sans for the rupee sign
    LAYOUT hero: arch picture left, headline right; phone: headline, picture, buttons. Menu in two aligned columns, one on phones */
 :root{color-scheme:light dark;--bg:light-dark(#FBF5EA,#1C0F0A);--bg2:light-dark(#F4EADA,#24140D);--ink:light-dark(#2E1A12,#F5EADB);--muted:light-dark(#6B5446,#CDB8A4);--maroon:#8E1B22;--maroon2:light-dark(#8E1B22,#C2414A);--gold:light-dark(#A97A2C,#DDAE62);--line:light-dark(#E6D7BF,#45302A);--card:light-dark(#FFFDF8,#2B1A12);--choc:#2B160E;--cream:#FBF5EA}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:only light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:128px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .rs{font-family:"Noto Sans",sans-serif;font-weight:700}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(4vw,16px)}
