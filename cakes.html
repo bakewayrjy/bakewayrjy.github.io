@@ -19,7 +19,7 @@
 /* Cake menu from the Google Sheet (Apps Script web-app link). The request starts here, while the rest of the page is still loading. */
 window.SHEET_URL = 'https://script.google.com/macros/s/AKfycbyYQsfPGEuS1SHLXD6kJiQmqPKJpovhOqLT30ON6Ha4E76vNzkhVVIlqStFPAWPSWlY/exec';
 window.BW_MENU = fetch(window.SHEET_URL).then(r => r.ok ? r.json() : Promise.reject(r.status));   // live sheet (1–2 s)
-window.BW_STATIC = fetch('menu.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status));   // copy on this site, kept up to date by GitHub (fast)
+window.BW_STATIC = fetch('menu.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status));   // copy on this site, kept up to date by GitHub (fast)
 window.BW_MENU.catch(() => {}); window.BW_STATIC.catch(() => {});
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
