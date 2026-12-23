@@ -35,7 +35,8 @@ jobs:
           if not isinstance(d, dict) or not isinstance(d.get("cakes"), list) or not d["cakes"]:
               sys.exit("Menu looks empty or broken - keeping the old menu.json")
           d.pop("updated", None)          # changes on every call; leaving it out avoids pointless commits
-          json.dump(d, open("menu.json", "w"), ensure_ascii=False, separators=(",", ":"))
+          json.dump(d, open("menu.json", "w"), ensure_ascii=False, indent=2)   # readable: one value per line
+          open("menu.json", "a").write("\n")
           print(len(d["cakes"]), "cakes")
           PY
           rm menu.new.json
