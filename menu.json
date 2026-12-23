@@ -1,1 +1,107 @@
-{"settings":{"egglessPerKg":100},"categories":[{"name":"Classic Cakes","sub":"Timeless flavours, baked fresh","order":1,"show":true},{"name":"Celebration Cakes","sub":"Showstoppers for big moments","order":2,"show":true},{"name":"Designer Cakes","sub":"Hand-finished, made to your theme","order":3,"show":true}],"cakes":[{"id":"black-forest","name":"Black Forest","category":"Classic Cakes","prices":{"1":750,"2":1450,"3":2100,"0.5":450,"1.5":1100},"egglessExtra":null,"egg":"Egg & Eggless","photo":"1h892ec2GVPYpPPOvQ5GzlLoQsd61hNHN","available":"Yes","description":"Chocolate sponge, whipped cream and cherries.","bestseller":true,"order":1,"customisable":true,"notice":null,"tags":[]},{"id":"rainbow-cake","name":"Rainbow Cake","category":"Celebration Cakes","prices":{"1":1300,"2":2500,"3":3600,"1.5":1900},"egglessExtra":null,"egg":"Egg & Eggless","photo":"1DQkBnmmt5D5YtH_NYyibtDY-RxwzB4ge","available":"Yes","description":"Six colourful layers with vanilla cream.","bestseller":true,"order":1,"customisable":true,"notice":24,"tags":["Kids"]},{"id":"kids-theme-cake","name":"Kids Theme Cake","category":"Designer Cakes","prices":{"1":1400,"2":2600,"3":3800,"1.5":2000},"egglessExtra":150,"egg":"Egg & Eggless","photo":"1PYxEjfOx_zuDCf0rbBig5sTEhadZQoff","available":"Yes","description":"Your favourite character or theme.","bestseller":false,"order":1,"customisable":true,"notice":24,"tags":["Kids"]}],"types":["Fresh Cream","Buttercream","Semi-Fondant","Fondant","Chocolate Ganache"],"shapes":["Round","Square","Heart"]}
+{
+  "settings": {
+    "egglessPerKg": 100
+  },
+  "categories": [
+    {
+      "name": "Classic Cakes",
+      "sub": "Timeless flavours, baked fresh",
+      "order": 1,
+      "show": true
+    },
+    {
+      "name": "Celebration Cakes",
+      "sub": "Showstoppers for big moments",
+      "order": 2,
+      "show": true
+    },
+    {
+      "name": "Designer Cakes",
+      "sub": "Hand-finished, made to your theme",
+      "order": 3,
+      "show": true
+    }
+  ],
+  "cakes": [
+    {
+      "id": "black-forest",
+      "name": "Black Forest",
+      "category": "Classic Cakes",
+      "prices": {
+        "1": 750,
+        "2": 1450,
+        "3": 2100,
+        "0.5": 450,
+        "1.5": 1100
+      },
+      "egglessExtra": null,
+      "egg": "Egg & Eggless",
+      "photo": "1h892ec2GVPYpPPOvQ5GzlLoQsd61hNHN",
+      "available": "Yes",
+      "description": "Chocolate sponge, whipped cream and cherries.",
+      "bestseller": true,
+      "order": 1,
+      "customisable": true,
+      "notice": null,
+      "tags": []
+    },
+    {
+      "id": "rainbow-cake",
+      "name": "Rainbow Cake",
+      "category": "Celebration Cakes",
+      "prices": {
+        "1": 1300,
+        "2": 2500,
+        "3": 3600,
+        "1.5": 1900
+      },
+      "egglessExtra": null,
+      "egg": "Egg & Eggless",
+      "photo": "1DQkBnmmt5D5YtH_NYyibtDY-RxwzB4ge",
+      "available": "Yes",
+      "description": "Six colourful layers with vanilla cream.",
+      "bestseller": true,
+      "order": 1,
+      "customisable": true,
+      "notice": 24,
+      "tags": [
+        "Kids"
+      ]
+    },
+    {
+      "id": "kids-theme-cake",
+      "name": "Kids Theme Cake",
+      "category": "Designer Cakes",
+      "prices": {
+        "1": 1400,
+        "2": 2600,
+        "3": 3800,
+        "1.5": 2000
+      },
+      "egglessExtra": 150,
+      "egg": "Egg & Eggless",
+      "photo": "1PYxEjfOx_zuDCf0rbBig5sTEhadZQoff",
+      "available": "Yes",
+      "description": "Your favourite character or theme.",
+      "bestseller": false,
+      "order": 1,
+      "customisable": true,
+      "notice": 24,
+      "tags": [
+        "Kids"
+      ]
+    }
+  ],
+  "types": [
+    "Fresh Cream",
+    "Buttercream",
+    "Semi-Fondant",
+    "Fondant",
+    "Chocolate Ganache"
+  ],
+  "shapes": [
+    "Round",
+    "Square",
+    "Heart"
+  ]
+}
