@@ -1,0 +1,50 @@
+# Bake Way — copies the cake menu from the Google Sheet into menu.json on this site.
+# Runs every 15 minutes (GitHub may start it a few minutes late) or on demand: Actions → Update cake menu → Run workflow.
+# Uses only GitHub's built-in, temporary GITHUB_TOKEN for this repo — no stored secrets.
+name: Update cake menu
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cake-menu
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      MENU_URL: https://script.google.com/macros/s/AKfycbyYQsfPGEuS1SHLXD6kJiQmqPKJpovhOqLT30ON6Ha4E76vNzkhVVIlqStFPAWPSWlY/exec
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the menu from the sheet
+        run: curl -fsSL --retry 3 --retry-delay 5 --max-time 60 "$MENU_URL" -o menu.new.json
+
+      - name: Check it and write menu.json
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          d = json.load(open("menu.new.json"))
+          if not isinstance(d, dict) or not isinstance(d.get("cakes"), list) or not d["cakes"]:
+              sys.exit("Menu looks empty or broken - keeping the old menu.json")
+          d.pop("updated", None)          # changes on every call; leaving it out avoids pointless commits
+          json.dump(d, open("menu.json", "w"), ensure_ascii=False, separators=(",", ":"))
+          print(len(d["cakes"]), "cakes")
+          PY
+          rm menu.new.json
+
+      - name: Save if the menu changed
+        run: |
+          git add menu.json
+          if git diff --cached --quiet; then echo "Menu unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update cake menu from the sheet"
+          git push
