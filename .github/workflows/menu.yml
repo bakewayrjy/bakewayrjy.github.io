@@ -1,11 +1,11 @@
 # Bake Way — copies the cake menu from the Google Sheet into menu.json on this site.
-# Runs every 15 minutes (GitHub may start it a few minutes late) or on demand: Actions → Update cake menu → Run workflow.
+# Runs every 5 minutes (GitHub may start it a few minutes late) or on demand: Actions → Update cake menu → Run workflow.
 # Uses only GitHub's built-in, temporary GITHUB_TOKEN for this repo — no stored secrets.
 name: Update cake menu
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+        - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
